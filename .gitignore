@@ -1,0 +1,10 @@
+# 1. Ignore everything by default
+*
+
+# 2. Allow essential project files
+!.gitignore
+!LICENSE
+!README.md
+!go.mod
+!go.sum
+!*.go
